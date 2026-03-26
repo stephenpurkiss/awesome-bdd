@@ -77,6 +77,9 @@ A curated list of courses, tutorials, libraries, tips and tricks, books, videos 
 
 ## Tools
 
+### AI-Native
+- [BDDForge](https://github.com/stephenpurkiss/bdd-forge) - AI-native BDD toolkit for Claude Code. Generate Gherkin scenarios from natural language requirements, validate syntax, detect 15+ named anti-patterns, scaffold step definitions in 5 languages (Python, JS, TS, Ruby, Java), analyze coverage gaps, and enforce BDD governance as executable specifications. Built from 152 real feature files encoding court rules as BDD. - by Stephen Purkiss.
+
 ### .NET
 - [Bard](https://github.com/sjclark76/Bard) - Bard is a test library written by Developers for Developers. It is as much a development tool as it is a test library. Although Bard is a .NET library it can be used to test any API if you want.
 - [Specflow](https://specflow.org/) - 
